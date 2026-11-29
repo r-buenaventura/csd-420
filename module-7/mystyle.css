@@ -1,0 +1,23 @@
+/* White fill with a black outline */
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+}
+
+/* Rectangular border around a circle's container */
+.border {
+    -fx-border-color: black;
+    -fx-border-width: 5;
+}
+
+/* Red fill with a red outline */
+#redcircle {
+    -fx-fill: red;
+    -fx-stroke: red;
+}
+
+/* Green fill with a green outline */
+#greencircle {
+    -fx-fill: green;
+    -fx-stroke: green;
+}
